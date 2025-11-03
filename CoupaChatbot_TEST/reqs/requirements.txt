@@ -1,0 +1,11 @@
+certifi==2021.10.8
+chardet==4.0.0
+docopt==0.6.2
+idna==2.10
+ply==3.11
+qtaf==5.5.18
+requests==2.27.1
+six==1.16.0
+urllib3==1.26.15
+yarg==0.1.9
+pyjwt==2.10.1
