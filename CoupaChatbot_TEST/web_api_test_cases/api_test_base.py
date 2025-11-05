@@ -201,12 +201,12 @@ class WebBaseTestCase(TestCase):
         }
         return self.session.headers.update(headers)
 
-    def request_action(self, data_payload, action=None):
+    def request_action(self, data_payload, action=None, file= None):
         req_url = self.url_format.format(action) if action else self.url_format.format(self.action)
         # req_url = self.url_format.format(self.action)
         self.log_info("req_url: '%s'" % req_url)
 
-        if self.is_json:
+        if self.is_json and not file:
             _payload = json.dumps(data_payload)
         else:
             _payload = data_payload
@@ -220,7 +220,10 @@ class WebBaseTestCase(TestCase):
         if self.method == "GET":
             ret = self.session.get(url=req_url, params=_payload, verify=False)
         else:
-            ret = self.session.post(url=req_url, data=_payload, verify=False)
+            if file:
+                ret = self.session.post(url=req_url, data=_payload, files=file, verify=False)
+            else:
+                ret = self.session.post(url=req_url, data=_payload, verify=False)
         self.log_info("response result : '%s'" % ret.text)
         # self.log_info("response result json : '%s'" % json.dumps(ret.json(), indent=4, ensure_ascii=False))
         print("")  # just add empty line in cmd output

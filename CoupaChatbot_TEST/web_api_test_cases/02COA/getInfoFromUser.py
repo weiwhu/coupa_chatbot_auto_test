@@ -18,12 +18,12 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": " how to choose the Contracting Legal Entity？",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[0]
             },
             {
                 "message": "Netherlands",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[0]
             }
         ],
@@ -45,12 +45,12 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": "how to choose the Contracting Legal Entity？",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[1]
             },
             {
                 "message": "Finland",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[1]
             }
         ],
@@ -72,12 +72,12 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": "how to choose the Contracting Legal Entity？",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[2]
             },
             {
                 "message": "China",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[2]
             }
         ],
@@ -99,12 +99,12 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": "how to choose the Contracting Legal Entity？",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[3]
             },
             {
                 "message": "France",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[3]
             }
         ],
@@ -126,7 +126,7 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": "how to choose the Contracting Legal Entity for Switzerland？",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[4]
             }
         ],
@@ -142,22 +142,22 @@ thread_id = [WebBaseTestCase.get_thread_id() for i in range(6)]
         'payload': [
             {
                 "message": "how to choose the Contracting Legal Entity?",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[5]
             },
             {
                 "message": "Switzerland",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[5]
             },
             {
                 "message": "help me search for the department and location",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[5]
             },
             {
                 "message": "i am purchasing for GITS",
-                'requisition_id': 24648,
+                'requisition_id': 6558,
                 "thread_id": thread_id[5]
             }
         ],

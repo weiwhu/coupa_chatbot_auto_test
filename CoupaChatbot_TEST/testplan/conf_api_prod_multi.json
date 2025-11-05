@@ -1,0 +1,19 @@
+{
+  "tests": ["web_api_test_cases"],
+  "excluded_name": [],
+  "owner": [],
+  "priority": ["BVT"],
+  "status": ["Ready"],
+  "tag": ["main", "prod"],
+  "excluded_tag": ["test"],
+  "working_dir": "./results",
+  "stop_on_failure": false,
+  "execute_type": "sequential",
+  "runner_type": "multithread",
+  "runner_args": " --concurrency=2",
+  "report_type": "xml",
+  "report_args": "",
+  "resmgr_backend_type": "local",
+  "share_data": {},
+  "global_parameters": {}
+}

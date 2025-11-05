@@ -129,12 +129,12 @@ class TestChatbotGetAssignment(WebBaseTestCase):
         'payload': [
             {
                 "message": "Please help me choose the project?",
-                'requisition_id': 33995,
+                'requisition_id': 99,
                 "thread_id": thread_id[3]
             },
             {
                 "message": "this is for an client project,and i purchasing for 45569",
-                'requisition_id': 33995,
+                'requisition_id': 99,
                 "thread_id": thread_id[3]
             }
         ],
@@ -146,7 +146,7 @@ class TestChatbotGetAssignment(WebBaseTestCase):
             {
                 "thread_id": thread_id[3],
                 "message": "According to the information given and Coupa users' historical requisitions, we found this project name matches your need:\n"
-                           "Project: **British Airways** - **BA CCD - Mobilise - 12w**\nSub-project: **Miscellaneous**"
+                           "Project: **RX Global** - **Client Development**\nSub-project: **Client Development**"
             }
         ]
     },
@@ -183,3 +183,15 @@ class TestChatbotGetRequisition(WebBaseTestCase):
     status = WebBaseTestCase.EnumStatus.Ready
     action = "chat_agent"
     tags = "main"
+
+
+
+
+
+
+
+
+if __name__ == '__main__':
+    from testbase.testcase import debug_run_all
+
+    debug_run_all()
