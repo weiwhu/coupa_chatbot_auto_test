@@ -69,7 +69,7 @@ more5Location_thread_id = WebBaseTestCase.get_thread_id()
         }],
         'result': [{
             "thread_id": "##exist##",
-            "message": "##contain##in##**Chhavi Sharma;45310;**Global IT Services (5V)**;"
+            "message": "##contain##in##Chhavi Sharma;45310;**Global IT Services (5V)**;"
                        "**Global Corporate (0000-TWRKS)**;not;user;Coupa;coupa-support@thoughtworks.com##"
         }]
     },
@@ -81,7 +81,7 @@ more5Location_thread_id = WebBaseTestCase.get_thread_id()
         }],
         'result': [{
             "thread_id": "##exist##",
-            "message": "##contain##in##**Chris Schwarz;**Finance (80)**;**Global Corporate (0000-TWRKS)**;"
+            "message": "##contain##in##Chris Schwarz;**Finance (80)**;**Global Corporate (0000-TWRKS)**;"
                        "purchasing;region;country;city;bear;active;coupa;approver##"
         }],
     },
@@ -105,7 +105,7 @@ more5Location_thread_id = WebBaseTestCase.get_thread_id()
         }],
         'result': [{
             "thread_id": "##exist##",
-            "message": "##contain##in##**Alicia Jackson;44933;**Business Services (72)**;"
+            "message": "##contain##in##Alicia Jackson;44933;**Business Services (72)**;"
                        "**Global Corporate (0000-TWRKS)**;not;user;Coupa;coupa-support@thoughtworks.com##"
         }]
     },
@@ -117,7 +117,7 @@ more5Location_thread_id = WebBaseTestCase.get_thread_id()
         }],
         'result': [{
             "thread_id": "##exist##",
-            "message": "##contain##in##**Gabriel Gavasso;13650;**OPS - Tech & BusServ, Healthcare & Life Science, Media & Publishing (2N)**;"
+            "message": "##contain##in##Gabriel Gavasso;13650;**OPS - Tech & BusServ, Healthcare & Life Science, Media & Publishing (2N)**;"
                        "**Madrid (1802-TWESP)**;**Barcelona (1801-TWESP)**;**Málaga (1803-TWESP)**;**Spain Corporate (1800-TWESP)**;"
                        "confirm;active;user;Coupa;approver##"
         }]
@@ -130,7 +130,7 @@ more5Location_thread_id = WebBaseTestCase.get_thread_id()
         }],
         'result': [{
             "thread_id": "##exist##",
-            "message": "##contain##in##**Priya Malhotra;**DEC Region (1S)**;"
+            "message": "##contain##in##Priya Malhotra;**DEC Region (1S)**;"
                        "location and business unit;not;user;Coupa;coupa-support@thoughtworks.com##"
         }]
     },
